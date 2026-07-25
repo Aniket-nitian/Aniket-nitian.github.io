@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aniket Kumar — Full Stack / Gen AI Developer</title>
+<meta name="description" content="Aniket Kumar — Full Stack Developer specializing in Gen AI &amp; Agentic AI. MERN stack, RAG pipelines, backend engineering.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23151515%22/><text x=%2250%22 y=%2266%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23F54E00%22 font-family=%22monospace%22>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= TOP NAV ================= -->
+<header class="topbar">
+  <a href="#home" class="brand">
+    <span class="brand-mark">AK</span>
+    <span class="brand-name">aniket<span class="dim">.dev</span></span>
+  </a>
+  <nav class="topnav" id="topnav">
+    <a href="#about">About</a>
+    <a href="#stack">Stack</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-primary topbar-cta" href="assets/Aniket_Kumar_Resume.pdf" download>Resume ↓</a>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ================= DESKTOP ================= -->
+<div class="desktop" id="home">
+
+  <!-- decorative blobs -->
+  <div class="blob blob-orange"></div>
+  <div class="blob blob-green"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- LEFT DOCK -->
+  <aside class="dock dock-left">
+    <button class="dock-item" data-target="#home"><span class="dock-icon">🏠</span><span>Home</span></button>
+    <button class="dock-item" data-target="#about"><span class="dock-icon">🙋</span><span>About</span></button>
+    <button class="dock-item" data-target="#stack"><span class="dock-icon">🧰</span><span>Stack</span></button>
+    <button class="dock-item" data-target="#projects"><span class="dock-icon">🗂️</span><span>Projects</span></button>
+    <button class="dock-item" data-target="#experience"><span class="dock-icon">🛰️</span><span>Experience</span></button>
+    <button class="dock-item" data-target="#achievements"><span class="dock-icon">🏆</span><span>Wins</span></button>
+  </aside>
+
+  <!-- RIGHT DOCK -->
+  <aside class="dock dock-right">
+    <a class="dock-item" href="https://github.com/Aniket-nitian" target="_blank" rel="noopener"><span class="dock-icon">🐙</span><span>GitHub</span></a>
+    <a class="dock-item" href="https://www.linkedin.com/in/aniket-chauhan-547939314/" target="_blank" rel="noopener"><span class="dock-icon">💼</span><span>LinkedIn</span></a>
+    <a class="dock-item" href="mailto:anik807621@gmail.com"><span class="dock-icon">✉️</span><span>Email</span></a>
+    <a class="dock-item" href="https://www.geeksforgeeks.org/profile/anik804q83?tab=activity" target="_blank" rel="noopener"><span class="dock-icon">🧮</span><span>GFG</span></a>
+    <a class="dock-item" href="assets/Aniket_Kumar_Resume.pdf" download><span class="dock-icon">📄</span><span>Resume</span></a>
+    <button class="dock-item" id="trashIcon"><span class="dock-icon">🗑️</span><span>Trash</span></button>
+  </aside>
+
+  <main class="canvas">
+
+    <!-- ============ HERO WINDOW ============ -->
+    <section class="window hero-window" data-window>
+      <div class="window-titlebar">
+        <span class="window-title"><span class="mono">~/</span>whoami.sh</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body hero-body">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot-live"></span> final-year student · open to interesting problems</div>
+          <h1>Shipping code into <span class="highlight">production-ready mode</span></h1>
+          <p class="hero-sub">
+            I'm Aniket Kumar, a full-stack developer focused on <strong>backend engineering, Gen AI, and
+            distributed systems</strong> — production-grade microservices, AI-powered applications, and
+            developer tools built with React, Node.js, FastAPI, PostgreSQL, Docker, and LangChain. Currently
+            a final-year Mechanical Engineering student at NIT Manipur, based in Hyderabad on exchange at
+            IIT&nbsp;Hyderabad.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See projects</a>
+            <a href="https://github.com/Aniket-nitian" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
+        <div class="hero-terminal">
+          <div class="terminal-head">
+            <span class="t-dot t-red"></span><span class="t-dot t-yellow"></span><span class="t-dot t-green"></span>
+            <span class="terminal-path">bash</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="prompt">$</span> whoami</p>
+            <p class="out">aniket-kumar · full-stack · gen-ai · agentic-systems</p>
+            <p><span class="prompt">$</span> cat focus.txt</p>
+            <p class="out">RAG pipelines · LLM agent orchestration · scalable APIs</p>
+            <p><span class="prompt">$</span> <span class="caret">_</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / AVATAR WINDOW ============ -->
+    <section class="window" id="about" data-window>
+      <div class="window-titlebar">
+        <span class="window-title">about.md</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body about-body">
+        <div class="avatar-wrap">
+          <svg viewBox="0 0 200 220" class="mascot" role="img" aria-label="Illustrated avatar of Aniket coding at a laptop">
+            <ellipse cx="100" cy="205" rx="70" ry="10" fill="#151515" opacity="0.08"/>
+            <rect x="35" y="15" width="130" height="130" rx="18" fill="#FDECD8" stroke="#151515" stroke-width="3"/>
+            <circle cx="100" cy="75" r="42" fill="#F6C89F" stroke="#151515" stroke-width="3"/>
+            <path d="M60 60 Q100 20 140 60 L140 45 Q100 15 60 45 Z" fill="#151515"/>
+            <circle cx="83" cy="78" r="5" fill="#151515"/>
+            <circle cx="117" cy="78" r="5" fill="#151515"/>
+            <path d="M85 96 Q100 106 115 96" stroke="#151515" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <rect x="60" y="120" width="80" height="14" rx="4" fill="#151515"/>
+            <rect x="20" y="150" width="160" height="55" rx="10" fill="#151515"/>
+            <rect x="30" y="158" width="140" height="34" rx="4" fill="#4CE0A1" stroke="#151515" stroke-width="2"/>
+            <text x="100" y="180" text-anchor="middle" font-family="monospace" font-size="12" fill="#151515">&lt;/&gt; building…</text>
+            <circle cx="168" cy="30" r="16" fill="#F54E00" stroke="#151515" stroke-width="3"/>
+            <text x="168" y="35" text-anchor="middle" font-family="monospace" font-size="14" fill="#fff">AI</text>
+          </svg>
+        </div>
+        <div class="about-copy">
+          <h2>A mechanical engineer who fell into shipping software</h2>
+          <p>
+            I'm a final-year B.Tech Mechanical Engineering student at <strong>NIT Manipur</strong>, currently on a
+            student exchange program at <strong>IIT Hyderabad</strong>. Somewhere along the way I got pulled into
+            full-stack development and generative AI, and it stuck — I now spend most of my time designing
+            REST APIs, orchestrating LLM agents, and building systems meant to survive real usage, not just a demo.
+          </p>
+          <p>
+            I care about distributed systems, clean API design, and understanding a system deeply enough to
+            know where it'll break under load. Outside of that: 250+ DSA problems solved on GeeksforGeeks &amp;
+            LeetCode, and a growing habit of contributing to open source.
+          </p>
+          <ul class="fact-strip">
+            <li><strong>8.24</strong> CGPA</li>
+            <li><strong>250+</strong> DSA problems solved</li>
+            <li><strong>3rd</strong> place, ReGen Hackathon '25</li>
+            <li><strong>2027</strong> expected graduation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECH STACK / "SOCIAL PROOF" WINDOW ============ -->
+    <section class="window" id="stack" data-window>
+      <div class="window-titlebar">
+        <span class="window-title">stack.json</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h2>Tools I actually use</h2>
+        <p class="section-sub">Not a résumé keyword dump — this is what's in the last five commits.</p>
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3>Languages</h3>
+            <div class="pill-row">
+              <span class="pill">JavaScript</span><span class="pill">TypeScript</span><span class="pill">Python</span>
+              <span class="pill">Java</span><span class="pill">C / C++</span><span class="pill">SQL</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Databases</h3>
+            <div class="pill-row">
+              <span class="pill">PostgreSQL</span><span class="pill">MongoDB</span><span class="pill">MySQL</span>
+              <span class="pill">Redis</span><span class="pill">Prisma</span><span class="pill pill-accent">pgvector</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Frameworks &amp; Libraries</h3>
+            <div class="pill-row">
+              <span class="pill">React</span><span class="pill">Next.js</span><span class="pill">Node.js</span>
+              <span class="pill">Express</span><span class="pill">FastAPI</span><span class="pill">React Native</span>
+              <span class="pill">Pandas</span><span class="pill pill-accent">LangChain</span><span class="pill pill-accent">LangGraph</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Tools &amp; Platforms</h3>
+            <div class="pill-row">
+              <span class="pill">Git</span><span class="pill">Docker</span><span class="pill">BullMQ</span>
+              <span class="pill">WebSockets</span><span class="pill">REST APIs</span><span class="pill">OAuth</span><span class="pill">CI/CD</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Computer Science</h3>
+            <div class="pill-row">
+              <span class="pill">DSA</span><span class="pill">System Design</span><span class="pill">OOPs</span>
+              <span class="pill">DBMS</span><span class="pill">Operating Systems</span><span class="pill">Computer Networks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS WINDOW ============ -->
+    <section class="window" id="projects" data-window>
+      <div class="window-titlebar">
+        <span class="window-title">projects/</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h2>Featured builds</h2>
+        <p class="section-sub">Three projects, three different problems — trading, infra, and social impact.</p>
+
+        <div class="project-list">
+
+          <article class="project-card">
+            <div class="project-head">
+              <span class="project-tag">01 · Flagship</span>
+              <h3>TradeMind AI</h3>
+              <p class="project-tagline">AI-powered trading journal &amp; analytics platform for Indian traders</p>
+            </div>
+            <ul class="project-points">
+              <li>3-service microservices platform (React · Node/Express · Python/FastAPI) in a pnpm monorepo, deployed with Docker + CI/CD on Render.</li>
+              <li>17+ module REST API with JWT + Google OAuth, Prisma/PostgreSQL, and auto-generated OpenAPI docs.</li>
+              <li>Orchestrated 9+ LLM agents (LangChain/LangGraph + Gemini) for trade review, psychology coaching, and journal analysis.</li>
+              <li>pgvector embedding pipeline for RAG-powered search across trading notes.</li>
+              <li>Razorpay subscriptions, automated CSV sync for 5 major Indian brokers, React 19 + TypeScript dashboard.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="pill-row">
+                <span class="pill pill-sm">React</span><span class="pill pill-sm">FastAPI</span>
+                <span class="pill pill-sm">LangGraph</span><span class="pill pill-sm">pgvector</span><span class="pill pill-sm">Docker</span>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://trademind-web-y2om.onrender.com/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/Aniket-nitian/TradeMind" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <span class="project-tag">02 · Infra</span>
+              <h3>BuildForge</h3>
+              <p class="project-tagline">A mini CI/CD platform — clone → install → test → build, on every push</p>
+            </div>
+            <ul class="project-points">
+              <li>Automates the full pipeline for GitHub repositories through a dashboard, API, and webhooks.</li>
+              <li>Each build runs isolated in Docker with CPU/memory limits, with fallback to host-mode execution.</li>
+              <li>Decoupled API and worker via Redis + BullMQ for scalable background job processing.</li>
+              <li>Live build logs streamed over WebSockets with resumable delivery; webhooks secured with HMAC-SHA256.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="pill-row">
+                <span class="pill pill-sm">Express</span><span class="pill pill-sm">PostgreSQL</span>
+                <span class="pill pill-sm">Redis/BullMQ</span><span class="pill pill-sm">Docker</span><span class="pill pill-sm">WebSockets</span>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://buildforge-06xu.onrender.com/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/Aniket-nitian/BuildForge" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <span class="project-tag">03 · Social impact</span>
+              <h3>Surplus Food Management Platform</h3>
+              <p class="project-tagline">Connecting food donors with NGOs &amp; upcycling industries — 3rd place, ReGen Hackathon '25</p>
+            </div>
+            <ul class="project-points">
+              <li>Built donation coordination workflows and a user-friendly interface aimed at real-world civic impact.</li>
+              <li>Team project built in 48 hours straight during the hackathon's build phase.</li>
+              <li>Recognized as a top-3 finalist among PAN-India hackathon submissions focused on sustainability.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="pill-row">
+                <span class="pill pill-sm">React</span><span class="pill pill-sm">MongoDB</span>
+                <span class="pill pill-sm">Express</span><span class="pill pill-sm">Framer Motion</span>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://food-sync-sigma.vercel.app/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/Aniket-nitian/ReGen_Hackathon" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE / OPEN SOURCE WINDOW ============ -->
+    <section class="window" id="experience" data-window>
+      <div class="window-titlebar">
+        <span class="window-title">experience.log</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h2>Experience &amp; open source</h2>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>Open Source Contributor — Corsair Plugin Ecosystem</h3>
+                <span class="timeline-date">May 2026 – Present · Contract · Remote</span>
+              </div>
+              <p>Contributing production-ready plugins to Corsair's AI agent integration ecosystem in TypeScript,
+                improving plugin architecture, API integrations, and developer workflows through peer-reviewed
+                pull requests. Currently building a <strong>Google Address Verification</strong> integration to
+                expand supported enterprise services.</p>
+              <p>Shipped the <code>@corsair-dev/retailed</code> plugin: marketplace intelligence endpoints
+                (Product Search, StockX trends/search/product details, GOAT prices, usage tracking) with dual
+                authentication — API Key (<code>x-api-key</code>) and OAuth 2.0 (<code>Bearer</code>) support,
+                a centralized typed HTTP client, and consistent error handling. Went through a full
+                production-style review (Greptile bot + human reviewers) before merging.</p>
+              <a class="inline-link" href="https://github.com/corsairdev/corsair/pull/459" target="_blank" rel="noopener">View merged PR #459 ↗</a>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <h3>ReGen Hackathon — Surplus Food Management Platform</h3>
+                <span class="timeline-date">Feb 2025 – Mar 2025 · On-site · Imphal</span>
+              </div>
+              <p>Built and enhanced a platform connecting food donors with NGOs and upcycling industries to
+                reduce surplus food waste. Placed <strong>3rd</strong> among PAN-India teams after 48 continuous
+                hours of build time.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS WINDOW ============ -->
+    <section class="window" id="achievements" data-window>
+      <div class="window-titlebar">
+        <span class="window-title">achievements/</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <div class="achievements-head">
+          <h2>Wins &amp; recognition</h2>
+          <div class="starburst">
+            <span>3rd&nbsp;PLACE<br>PAN-INDIA</span>
+          </div>
+        </div>
+        <p class="section-sub">ReGen Hackathon '25, Institute Innovation Council – NIT Manipur. 1.5 months of prep, 48 hours of straight build time.</p>
+        <div class="gallery">
+          <figure class="gallery-item gallery-wide">
+            <img src="images/achievement-award-cheque.jpg" alt="Team receiving the 2nd/3rd runner-up cheque on stage at ReGen Hackathon 2025, NIT Manipur" loading="lazy">
+            <figcaption>Prize ceremony — ReGen Hackathon '25</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/achievement-team-presenting.jpg" alt="Aniket presenting the project to judges at ReGen Hackathon 2025" loading="lazy">
+            <figcaption>Demoing to judges</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/achievement-trophy-certificate.jpg" alt="Trophy and certificate of excellence awarded at ReGen Hackathon 2025" loading="lazy">
+            <figcaption>Trophy &amp; certificate of excellence</figcaption>
+          </figure>
+        </div>
+
+        <div class="cert-strip">
+          <h3>Certifications</h3>
+          <div class="pill-row">
+            <span class="pill">AlgoUniversity — Dynamic Programming Camp</span>
+            <span class="pill">AlgoUniversity — Graphs Camp</span>
+            <span class="pill">Samsung Galaxy AI Treasure Hunt</span>
+            <span class="pill">CBDE — Entrepreneurship &amp; Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION WINDOW ============ -->
+    <section class="window" id="education" data-window>
+      <div class="window-titlebar">
+        <span class="window-title">education.yml</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h2>Education</h2>
+        <div class="edu-card">
+          <div>
+            <h3>NIT Manipur <span class="dim">|</span> IIT Hyderabad</h3>
+            <p class="project-tagline">B.Tech, Mechanical Engineering · Student Exchange Program, Hyderabad</p>
+          </div>
+          <div class="edu-meta">
+            <span class="pill">Aug 2023 – May 2027</span>
+            <span class="pill pill-accent">CGPA 8.24</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / FOOTER WINDOW ============ -->
+    <section class="window" id="contact" data-window>
+      <div class="window-titlebar">
+        <span class="window-title">contact.sh</span>
+        <div class="window-controls">
+          <button class="win-btn win-min" data-action="minimize" aria-label="Minimize">–</button>
+          <button class="win-btn win-close" data-action="close" aria-label="Close">×</button>
+        </div>
+      </div>
+      <div class="window-body contact-body">
+        <h2>Let's talk</h2>
+        <p class="section-sub">Have a project, an idea, or just want to talk about agentic systems? Reach out.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:anik807621@gmail.com">✉️ anik807621@gmail.com</a>
+          <a class="contact-link" href="https://github.com/Aniket-nitian" target="_blank" rel="noopener">🐙 github.com/Aniket-nitian</a>
+          <a class="contact-link" href="https://www.linkedin.com/in/aniket-chauhan-547939314/" target="_blank" rel="noopener">💼 LinkedIn</a>
+          <a class="contact-link" href="https://www.geeksforgeeks.org/profile/anik804q83?tab=activity" target="_blank" rel="noopener">🧮 GeeksforGeeks</a>
+          <a class="contact-link" href="assets/Aniket_Kumar_Resume.pdf" download>📄 Download résumé</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Aniket Kumar. Built from scratch, no template.</span>
+      <span class="visitor-counter" title="real visit count, powered by visitor-badge.laobi.icu">
+        <span class="mono">visits</span>
+        <img src="https://visitor-badge.laobi.icu/badge?page_id=aniket-kumar-dev.portfolio&left_color=%2314161a&right_color=%234ce0a1" alt="live visitor count" height="18" loading="lazy">
+      </span>
+    </footer>
+
+  </main>
+</div>
+
+<!-- Trash easter-egg modal -->
+<div class="trash-modal" id="trashModal">
+  <div class="trash-modal-inner">
+    <button class="win-btn win-close" id="trashClose" aria-label="Close">×</button>
+    <p class="mono">$ rm -rf ./bugs</p>
+    <p>Nothing in here. I don't delete production data — ask me about the time I almost did.</p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
